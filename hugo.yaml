@@ -1,5 +1,5 @@
 baseURL: "https://hugo-profile.netlify.app"
-languageCode: "pt-br"
+languageCode: "en-us"
 title: "Pedro Victor"
 theme: hugo-profile
 
@@ -24,36 +24,35 @@ languages:
           title: Image gallery
           url: /gallery
           weight: 2
-  es:
-    languageName: "Español"
+  pt:
+    languageName: "Português"
     weight: 2
-    contentDir: "content/es"
+    contentDir: "content/pt"
     menu:
       main:
         - identifier: blog
           name: Blog
-          title: Publicaciones del blog
-          url: /es/blogs
+          title: Publicações do Blog
+          url: /pt/blogs
           weight: 1
         - identifier: gallery
-          name: Galería
-          title: Galería de imágenes
-          url: /es/gallery
+          name: Galeria
+          title: Galeria de imagens
+          url: /pt/gallery
           weight: 2
     params:
       hero:
         intro: "Olá, meu nome é"
         title: "Pedro Victor"
-        subtitle: "Engenharia de segurança"
+        subtitle: "Deixando sua defesa mais segura"
         content: "Análise de vulnerabilidades e aplicação de práticas de segurança para proteção de sistemas."
         button:
-          name: "Currículum"
+          name: "Resumo"
       about:
         title: "Sobre mim"
         content: |-
-          Soy una desarrolladora de software con pasión por el desarrollo web. Tengo experiencia en ciencias de la computación y matemáticas, y tengo un fuerte interés en la intersección de la tecnología y el arte. Actualmente trabajo como desarrolladora de software en [ejemplo org.](https://example.com) en San Francisco, CA.
-
-          Actualmente estoy trabajando en un proyecto que se utilizará para ayudar a las personas a encontrar la mejor manera de moverse por la ciudad.
+          Sou um estudante de Engenharia de Software com foco em Cibersegurança, voltado à análise de vulnerabilidades, pentest e proteção de sistemas.
+          Desenvolvo minha base de forma prática por meio de projetos próprios, plataformas de CTF e formações especializadas, buscando evolução constante e aplicação real dos conceitos de segurança.
         skills:
           title: "Aquí hay algunas tecnologías con las que he estado trabajando recientemente:"
       experience:
@@ -167,8 +166,8 @@ languages:
               url: "https://example.com"
       projects:
         items:
-          - title: Hugo Profile
-            content: Una plantilla Hugo altamente personalizable y centrada en dispositivos móviles para portafolio personal y blog.
+          - title: Shield.py
+            content: Um script em python para analisar se há vulnerabilidades em um arquivo ou URL, usando a API do VirusTotal.
             image: /images/projects/profile.png
             featured:
               name: Demo
@@ -373,7 +372,7 @@ languages:
               url: "https://example.com"
       projects:
         items:
-          - title: Hugo Profile
+          - Shield.py
             content: Un modèle Hugo hautement personnalisable et axé sur le mobile pour portfolio personnel et blog.
             image: /images/projects/profile.png
             featured:
@@ -579,7 +578,7 @@ params:
     socialLinks:
       fontAwesomeIcons:
         - icon: fab fa-github
-          url: https://example.com
+          url: https://www.github.com/tatucode
         - icon: fab fa-x-twitter
           url: https://example.com
       customIcons:
@@ -756,7 +755,7 @@ params:
     enable: true
     # title: "Custom Name"
     items:
-      - title: Hugo Profile
+      - Shield.py
         content: A highly customizable and mobile first Hugo template for personal portfolio and blog.
         image: /images/projects/profile.png
         featured:

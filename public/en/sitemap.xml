@@ -5,8 +5,8 @@
     <loc>http://localhost:1313/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="http://localhost:1313/es/"
+                hreflang="pt"
+                href="http://localhost:1313/pt/"
                 />
     <xhtml:link
                 rel="alternate"
@@ -15,15 +15,15 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-br"
+                hreflang="en-us"
                 href="http://localhost:1313/"
                 />
   </url><url>
     <loc>http://localhost:1313/categories/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="http://localhost:1313/es/categories/"
+                hreflang="pt"
+                href="http://localhost:1313/pt/categories/"
                 />
     <xhtml:link
                 rel="alternate"
@@ -32,15 +32,15 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-br"
+                hreflang="en-us"
                 href="http://localhost:1313/categories/"
                 />
   </url><url>
     <loc>http://localhost:1313/tags/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="http://localhost:1313/es/tags/"
+                hreflang="pt"
+                href="http://localhost:1313/pt/tags/"
                 />
     <xhtml:link
                 rel="alternate"
@@ -49,7 +49,7 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-br"
+                hreflang="en-us"
                 href="http://localhost:1313/tags/"
                 />
   </url>
