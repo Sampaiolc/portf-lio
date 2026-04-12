@@ -1,6 +1,6 @@
 baseURL: "https://hugo-profile.netlify.app"
-languageCode: "en-us"
-title: "Hugo Profile"
+languageCode: "pt-br"
+title: "Pedro Victor"
 theme: hugo-profile
 
 # Multilingual configuration
@@ -42,14 +42,14 @@ languages:
           weight: 2
     params:
       hero:
-        intro: "Hola, mi nombre es"
-        title: "Isabella."
-        subtitle: "Construyo cosas para la web"
-        content: "Una desarrolladora apasionada de aplicaciones web. Tiendo a hacer uso de tecnologías web modernas para construir sitios web que se ven geniales, se sienten fantásticos y funcionan correctamente."
+        intro: "Olá, meu nome é"
+        title: "Pedro Victor"
+        subtitle: "Engenharia de segurança"
+        content: "Análise de vulnerabilidades e aplicação de práticas de segurança para proteção de sistemas."
         button:
           name: "Currículum"
       about:
-        title: "Sobre Mí"
+        title: "Sobre mim"
         content: |-
           Soy una desarrolladora de software con pasión por el desarrollo web. Tengo experiencia en ciencias de la computación y matemáticas, y tengo un fuerte interés en la intersección de la tecnología y el arte. Actualmente trabajo como desarrolladora de software en [ejemplo org.](https://example.com) en San Francisco, CA.
 
@@ -249,7 +249,7 @@ languages:
     params:
       hero:
         intro: "Bonjour, je m'appelle"
-        title: "Isabella."
+        title: "Pedro Victor"
         subtitle: "Je construis des choses pour le web"
         content: "Une développeuse passionnée d'applications web. J'ai tendance à utiliser des technologies web modernes pour créer des sites web qui ont fière allure, qui sont agréables et qui fonctionnent correctement."
         button:
@@ -562,10 +562,10 @@ params:
   # Hero
   hero:
     enable: true
-    intro: "Hi, my name is"
-    title: "Isabella."
-    subtitle: "I build things for the web"
-    content: "A passionate web app developer. I tend to make use of modern web technologies to build websites that look great, feel fantastic, and function correctly."
+    intro: "Olá, meu nome é"
+    title: "Pedro Victor"
+    subtitle: " Deixando sua defesa mais segura "
+    content: "Análise de vulnerabilidades e aplicação de práticas de segurança para proteção de sistemas."
     image: /images/hero.svg
     bottomImage:
       enable: true
@@ -589,7 +589,7 @@ params:
   # About
   about:
     enable: true
-    title: "About Me"
+    title: "Sobre mim"
     image: "/images/me.png"
     content: |-
       I am a software developer with a passion for web development. I have a background in computer science and mathematics, and I have a strong interest in the intersection of technology and art. I am currently working as a software developer at [example org.](https://example.com) in San Francisco, CA.

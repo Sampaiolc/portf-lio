@@ -5,7 +5,7 @@
     <loc>http://localhost:1313/es/categories/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
+                hreflang="pt-br"
                 href="http://localhost:1313/categories/"
                 />
     <xhtml:link
@@ -22,7 +22,7 @@
     <loc>http://localhost:1313/es/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
+                hreflang="pt-br"
                 href="http://localhost:1313/"
                 />
     <xhtml:link
@@ -39,7 +39,7 @@
     <loc>http://localhost:1313/es/tags/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
+                hreflang="pt-br"
                 href="http://localhost:1313/tags/"
                 />
     <xhtml:link
